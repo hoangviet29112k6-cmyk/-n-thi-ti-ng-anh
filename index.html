@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#123b72"><title>Ôn thi Tiếng Anh</title>
+<style>
+:root{--blue:#1769aa;--navy:#123b72;--bg:#f3f6fb;--ink:#182230;--muted:#64748b;--line:#dce5ef}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,Arial,sans-serif}
+header{background:linear-gradient(135deg,var(--navy),#1976b9);color:white;padding:26px 18px}.wrap{max-width:850px;margin:auto;padding:0 15px}
+h1{font-size:26px;margin:0 0 5px}header p{margin:0;color:#e5f1ff}main{padding:18px 0 40px}
+.panel{background:white;border:1px solid var(--line);border-radius:16px;padding:17px;margin-bottom:15px;box-shadow:0 3px 12px #183b6410}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;justify-content:space-between}
+select,button{font:inherit;border-radius:10px;padding:11px 14px;border:1px solid var(--line);background:white;color:var(--ink)}
+button{cursor:pointer;font-weight:650}button.primary{background:var(--blue);border-color:var(--blue);color:white}
+.stats{display:flex;gap:9px;flex-wrap:wrap;margin-top:12px}.stat{background:#eaf3fb;color:#174d7c;padding:6px 10px;border-radius:20px;font-size:13px;font-weight:650}
+.progress{height:8px;background:#e8eef5;border-radius:20px;overflow:hidden;margin-top:13px}.bar{height:100%;background:#1c8a59;width:0}
+.qnum{color:var(--blue);font-weight:750;font-size:13px}.question{font-size:19px;font-weight:700;margin:8px 0 14px}
+.option{display:flex;gap:10px;padding:12px;border:1px solid var(--line);border-radius:11px;margin:9px 0;cursor:pointer}
+.option input{margin-top:5px;accent-color:var(--blue)}.option:has(input:checked){border-color:var(--blue);background:#eff7ff}
+.actions{display:flex;gap:9px;justify-content:space-between;margin-top:17px}.hidden{display:none!important}
+.muted{color:var(--muted);font-size:14px}.result{text-align:center;padding:22px}.score{font-size:46px;color:var(--blue);font-weight:800}
+.feedback{padding:12px;border-radius:10px;margin-top:12px;font-size:14px}.good{background:#eaf8ef;color:#12633a}.bad{background:#fff0ee;color:#982d25}
+footer{text-align:center;color:var(--muted);font-size:13px;padding:20px}
+@media(max-width:520px){h1{font-size:23px}.panel{padding:14px}.question{font-size:17px}.actions button{flex:1}}
+</style></head>
+<body>
+<header><div class="wrap"><h1>Ôn thi Tiếng Anh</h1><p>Luyện tập ngữ pháp · Từ vựng · Đọc hiểu</p></div></header>
+<main class="wrap">
+<section class="panel"><div class="row"><div><h2>Chọn nội dung ôn tập</h2><div class="muted">Chọn chủ đề rồi bắt đầu làm bài.</div></div>
+<select id="category"><option value="all">Tất cả chủ đề</option><option value="grammar">Ngữ pháp</option><option value="reading">Đọc hiểu</option><option value="vocab">Từ vựng và giao tiếp</option></select></div>
+<div class="stats"><span class="stat" id="count">20 câu hỏi</span><span class="stat">4 lựa chọn / câu</span><span class="stat">Chấm điểm tự động</span></div><div class="progress"><div class="bar" id="bar"></div></div></section>
+<section class="panel" id="quiz"><div class="row"><b id="number">SẴN SÀNG</b><span class="muted" id="position">0 câu</span></div>
+<div class="question" id="question">Nhấn Bắt đầu để làm bài.</div><div id="options"></div><div id="feedback" class="feedback hidden"></div>
+<div class="actions"><button id="start" class="primary">Bắt đầu làm bài</button><button id="prev" class="hidden">Câu trước</button><button id="next" class="primary hidden">Câu tiếp</button></div></section>
+<section class="panel hidden result" id="result"><h2>Hoàn thành bài ôn tập!</h2><div class="score" id="score">0/20</div><p id="summary"></p><button class="primary" id="retry">Làm lại bài</button></section>
+<section class="panel"><h2>Mẹo ôn tập</h2><p class="muted">Đọc kỹ câu hỏi, xác định thì của động từ và các từ chỉ thời gian. Với bài đọc hiểu, hãy tìm thông tin trực tiếp trong đoạn văn trước khi chọn đáp án.</p></section>
+</main><footer>Trang ôn tập Tiếng Anh · Tối ưu cho điện thoại và máy tính</footer>
+<script>
+const bank=[
+{c:"grammar",q:"They _____ playing football on Sundays.",o:["likes","like","liking","liked"],a:1,e:"They đi với động từ nguyên mẫu ở hiện tại đơn: like."},
+{c:"grammar",q:"David wants _____ for a big company.",o:["work","worked","to work","working"],a:2,e:"Cấu trúc want + to-infinitive."},
+{c:"grammar",q:"They don't have _____ brothers or sisters.",o:["some","any","much","a"],a:1,e:"Trong câu phủ định, any thường đi với danh từ số nhiều."},
+{c:"grammar",q:"How _____ sugar does he need to buy?",o:["many","much","few","lots"],a:1,e:"Sugar không đếm được nên dùng How much."},
+{c:"grammar",q:"Peter _____ in an office in the city centre.",o:["work","working","works","to work"],a:2,e:"Peter là ngôi thứ ba số ít, động từ thêm -s."},
+{c:"grammar",q:"Lan is _____ most beautiful girl in my class.",o:["a","an","the","some"],a:2,e:"So sánh nhất thường dùng mạo từ the."},
+{c:"grammar",q:"How many languages can she _____?",o:["speaks","speaking","speak","to speak"],a:2,e:"Sau can dùng động từ nguyên mẫu."},
+{c:"grammar",q:"I _____ him since we said goodbye a year ago.",o:["didn't see","don't see","haven't seen","wasn't seeing"],a:2,e:"Since + mốc thời gian thường dùng hiện tại hoàn thành."},
+{c:"grammar",q:"Look! The boy _____ over the wall.",o:["climbs","climbed","is climbing","climb"],a:2,e:"Look! diễn tả hành động đang xảy ra: hiện tại tiếp diễn."},
+{c:"grammar",q:"What _____ you do last night?",o:["do","did","are","have"],a:1,e:"Last night là dấu hiệu quá khứ đơn; dùng Did + chủ ngữ + V."},
+{c:"grammar",q:"We _____ here for 10 years.",o:["live","lived","have lived","are living"],a:2,e:"For 10 years diễn tả khoảng thời gian đến hiện tại."},
+{c:"grammar",q:"At weekends, we often eat out _____ a restaurant.",o:["in","on","at","to"],a:0,e:"Cách diễn đạt tự nhiên: eat in a restaurant."},
+{c:"grammar",q:"Last month she _____ Ha Noi for Tokyo.",o:["leaves","left","has left","leaving"],a:1,e:"Last month là dấu hiệu quá khứ đơn: left."},
+{c:"grammar",q:"We _____ reading newspapers at the moment.",o:["am","is","are","be"],a:2,e:"At the moment dùng hiện tại tiếp diễn; We đi với are."},
+{c:"vocab",q:"What is the closest meaning of 'pressure' in the yoga passage?",o:["mental stress","holiday","hobby","movement"],a:0,e:"Pressure trong bài nói về áp lực học tập, gần nghĩa mental stress."},
+{c:"vocab",q:"Could you do me a favour? — _____",o:["What can I do for you?","Why?","Good night.","See you yesterday."],a:0,e:"Đây là câu đáp phù hợp khi ai đó nhờ giúp đỡ."},
+{c:"vocab",q:"Playing football and camping are _____ activities.",o:["outdoor","inside","indoorly","home"],a:0,e:"Outdoor activities là hoạt động ngoài trời."},
+{c:"reading",q:"According to the passage, is Quang's garden real?",o:["Yes, it is a real garden.","No, it is a virtual garden.","It belongs to his parents.","The passage does not say."],a:1,e:"Đoạn văn nêu rõ: his garden is a virtual one."},
+{c:"reading",q:"What may happen if teenagers use computers too much?",o:["They become more active.","It may harm their minds and bodies.","They always get better marks.","They sleep outdoors."],a:1,e:"Bài đọc cho biết dùng máy tính quá nhiều có thể ảnh hưởng xấu đến tinh thần và thể chất."},
+{c:"reading",q:"According to the yoga passage, when is a good time to do yoga?",o:["After a large meal","Before breakfast","At midnight","Only in the afternoon"],a:1,e:"Đoạn văn nêu thời điểm lý tưởng để tập yoga là trước bữa sáng."}
+];
+let questions=[],index=0,answers={};
+const $=id=>document.getElementById(id);
+function load(){let cat=$("category").value;questions=bank.filter(x=>cat==="all"||x.c===cat);index=0;answers={};$("count").textContent=questions.length+" câu hỏi";$("result").classList.add("hidden");$("quiz").classList.remove("hidden");$("number").textContent="SẴN SÀNG";$("position").textContent="0 / "+questions.length;$("question").textContent="Nhấn Bắt đầu để làm bài.";$("options").innerHTML="";$("feedback").classList.add("hidden");$("start").classList.remove("hidden");$("prev").classList.add("hidden");$("next").classList.add("hidden");$("bar").style.width="0%";}
+function render(){let q=questions[index];$("number").textContent="CÂU "+(index+1);$("position").textContent=(index+1)+" / "+questions.length;$("question").textContent=q.q;$("options").innerHTML=q.o.map((v,i)=>'<label class="option"><input type="radio" name="answer" value="'+i+'" '+(answers[index]===i?"checked":"")+'><span><b>'+String.fromCharCode(65+i)+'.</b> '+v+'</span></label>').join("");$("feedback").classList.add("hidden");$("prev").classList.toggle("hidden",index===0);$("start").classList.add("hidden");$("next").classList.remove("hidden");$("next").textContent=index===questions.length-1?"Nộp bài":"Câu tiếp";$("bar").style.width=(index/questions.length*100)+"%";}
+function advance(){let selected=document.querySelector('input[name="answer"]:checked');if(selected)answers[index]=Number(selected.value);if(index<questions.length-1){index++;render()}else finish();}
+function finish(){let score=questions.reduce((s,q,i)=>s+(answers[i]===q.a?1:0),0);$("quiz").classList.add("hidden");$("result").classList.remove("hidden");$("score").textContent=score+" / "+questions.length;$("summary").textContent="Bạn trả lời đúng "+score+" câu ("+Math.round(score/questions.length*100)+"%). "+(score/questions.length>=.8?"Rất tốt! Hãy tiếp tục duy trì.":"Hãy xem lại phần giải thích và thử làm lại nhé.");$("bar").style.width="100%";}
+$("start").onclick=render;$("next").onclick=advance;$("prev").onclick=()=>{if(index>0){index--;render()}};$("retry").onclick=load;$("category").onchange=load;load();
+</script></body></html>
