@@ -34,6 +34,135 @@ footer{text-align:center;color:var(--muted);font-size:13px;padding:20px}
 <div class="actions"><button id="start" class="primary">Bắt đầu làm bài</button><button id="prev" class="hidden">Câu trước</button><button id="next" class="primary hidden">Câu tiếp</button></div></section>
 <section class="panel hidden result" id="result"><h2>Hoàn thành bài ôn tập!</h2><div class="score" id="score">0/20</div><p id="summary"></p><button class="primary" id="retry">Làm lại bài</button></section>
 <section class="panel"><h2>Mẹo ôn tập</h2><p class="muted">Đọc kỹ câu hỏi, xác định thì của động từ và các từ chỉ thời gian. Với bài đọc hiểu, hãy tìm thông tin trực tiếp trong đoạn văn trước khi chọn đáp án.</p></section>
+
+<style>
+.extra-wrap{margin-top:18px}.extra-wrap h2{margin:0 0 8px}.extra-wrap details.group{background:#fff;border:1px solid var(--line);border-radius:14px;margin:12px 0;overflow:hidden}.extra-wrap details.group>summary{cursor:pointer;padding:15px 17px;font-weight:750;color:#174d7c;background:#f7fbff}.extra-wrap .inside{padding:4px 17px 16px}.extra-wrap li{padding:8px 0;border-bottom:1px solid #edf1f6}.extra-wrap li:last-child{border:0}.answer{margin-top:5px;color:#12633a;font-size:14px}.answer b{color:#12633a}.writing-topic{background:#f5f9ff;border-radius:10px;padding:12px;margin:10px 0}.tagline{font-size:13px;color:var(--muted)}
+</style>
+<section class="panel extra-wrap" id="full-practice">
+<h2>📚 Bài tập bổ sung theo tài liệu</h2>
+<p class="muted">Đã bổ sung các dạng bài nhìn thấy trong ảnh tài liệu: chia động từ, đặt câu hỏi, sắp xếp câu, sửa lỗi sai, đọc hiểu và chủ đề viết. Mở từng mục để xem bài và đáp án.</p>
+
+<details class="group" open>
+<summary>III. Chia dạng đúng của động từ (14 câu)</summary><div class="inside"><ol>
+<li>Peter (be) ______ my pen pal. We (be) ______ friends for over two years.<div class="answer"><b>Đáp án:</b> is / have been.</div></li>
+<li>Tim! What ______ you (do) ______? I want you (pay) ______ more attention to the lesson.<div class="answer"><b>Đáp án:</b> are / doing / to pay.</div></li>
+<li>My father cannot (fix) ______ his motorbike anymore! He (buy) ______ a new one next week.<div class="answer"><b>Đáp án:</b> fix / is going to buy (cũng có thể dùng will buy tùy ngữ cảnh).</div></li>
+<li>I (not see) ______ him since we (say) ______ goodbye a year ago.<div class="answer"><b>Đáp án:</b> haven't seen / said.</div></li>
+<li>We (live) ______ here for 10 years.<div class="answer"><b>Đáp án:</b> have lived.</div></li>
+<li>My brother likes (listen) ______ to music very much.<div class="answer"><b>Đáp án:</b> listening.</div></li>
+<li>I (stay) ______ up late last night.<div class="answer"><b>Đáp án:</b> stayed.</div></li>
+<li>He often (watch) ______ TV in the evening.<div class="answer"><b>Đáp án:</b> watches.</div></li>
+<li>Peter likes (live) ______ in Viet Nam.<div class="answer"><b>Đáp án:</b> living.</div></li>
+<li>What ______ you (do) ______ last night?<div class="answer"><b>Đáp án:</b> did / do.</div></li>
+<li>Look! The boy (climb) ______ over the wall.<div class="answer"><b>Đáp án:</b> is climbing.</div></li>
+<li>Nam (not get) ______ good marks last year.<div class="answer"><b>Đáp án:</b> didn't get.</div></li>
+<li>We hope the weather (be) ______ cool tomorrow.<div class="answer"><b>Đáp án:</b> will be.</div></li>
+<li>I (go) ______ to work early yesterday.<div class="answer"><b>Đáp án:</b> went.</div></li>
+</ol></div></details>
+
+<details class="group">
+<summary>V. Đặt câu hỏi cho phần gạch chân (12 câu)</summary><div class="inside"><ol>
+<li>Hoa went to school late this morning <u>because her bike broke down</u>.<div class="answer"><b>Đáp án:</b> Why did Hoa go to school late this morning?</div></li>
+<li>I have to tidy <u>the living room</u> every day.<div class="answer"><b>Đáp án:</b> What do you have to tidy every day?</div></li>
+<li>She'll be home <u>after dinner</u>.<div class="answer"><b>Đáp án:</b> When will she be home?</div></li>
+<li>My mother gave me <u>a new bike</u> on my 14th birthday.<div class="answer"><b>Đáp án:</b> What did your mother give you on your 14th birthday?</div></li>
+<li>Nam often goes to school <u>by bus</u>.<div class="answer"><b>Đáp án:</b> How does Nam often go to school?</div></li>
+<li>Nga studied <u>well</u> this semester.<div class="answer"><b>Đáp án:</b> How did Nga study this semester?</div></li>
+<li>We have studied English <u>for 4 years</u>.<div class="answer"><b>Đáp án:</b> How long have you studied English?</div></li>
+<li>My best friend is <u>very helpful and friendly</u>.<div class="answer"><b>Đáp án:</b> What is your best friend like?</div></li>
+<li>They collect and empty garbage at <u>Dong Xuan market</u>.<div class="answer"><b>Đáp án:</b> Where do they collect and empty garbage?</div></li>
+<li>I get up at <u>5.30</u>.<div class="answer"><b>Đáp án:</b> What time do you get up?</div></li>
+<li>We <u>visited our friends</u> last night.<div class="answer"><b>Đáp án:</b> What did you do last night?</div></li>
+<li>I have lived here <u>for 10 years</u>.<div class="answer"><b>Đáp án:</b> How long have you lived here?</div></li>
+</ol></div></details>
+
+<details class="group">
+<summary>VI. Sắp xếp từ thành câu hoàn chỉnh (15 câu)</summary><div class="inside"><ol>
+<li>Could / tell / how / get / police station / me / to / to / you / the / please?<div class="answer"><b>Đáp án:</b> Could you tell me how to get to the police station, please?</div></li>
+<li>How much / cost / it / send / this letter / does / to / to / USA?<div class="answer"><b>Đáp án:</b> How much does it cost to send this letter to the USA?</div></li>
+<li>We / going / to Holland / see the tulips / next year / are / to.<div class="answer"><b>Đáp án:</b> We are going to Holland to see the tulips next year.</div></li>
+<li>The / his / looked / teeth / at / and / worry / dentist / him / told / to / not.<div class="answer"><b>Đáp án:</b> The dentist told him not to worry and looked at his teeth.</div></li>
+<li>Thao / didn't / morning / go / of / school / her / this / because / sickness / to.<div class="answer"><b>Đáp án:</b> Thao didn't go to school this morning because of her sickness.</div></li>
+<li>Peter / not go / school / last Wednesday / because / have / had cold.<div class="answer"><b>Đáp án:</b> Peter didn't go to school last Wednesday because he had a bad cold. <span class="tagline">(Đề in đại từ “she”, đã chỉnh thành “he” cho phù hợp với Peter.)</span></div></li>
+<li>you / get up / late / this morning / Did?<div class="answer"><b>Đáp án:</b> Did you get up late this morning?</div></li>
+<li>Could / a bike / you / ride / you / when / were / 8?<div class="answer"><b>Đáp án:</b> Could you ride a bike when you were 8?</div></li>
+<li>How much / there / in / is / rice / pot / the?<div class="answer"><b>Đáp án:</b> How much rice is there in the pot?</div></li>
+<li>He / reading / in / enjoys / his / free time.<div class="answer"><b>Đáp án:</b> He enjoys reading in his free time.</div></li>
+<li>they / monument / ago / build / ten / this / Did / years?<div class="answer"><b>Đáp án:</b> Did they build this monument ten years ago?</div></li>
+<li>go / is / afternoon / our / for / us / it / to / this / meeting / necessary?<div class="answer"><b>Đáp án:</b> Is it necessary for us to go to this meeting this afternoon?</div></li>
+<li>trip / than / Ho Chi Minh / the / was / expected / cheaper / City / I / to.<div class="answer"><b>Đáp án tham khảo:</b> I expected the trip to Ho Chi Minh City was cheaper than ... <span class="tagline">Câu trong ảnh bị thiếu phần đứng sau “than” hoặc có thể in nhầm “was”; cần đối chiếu bản gốc để chốt câu hoàn chỉnh.</span></div></li>
+<li>The / his / looked / teeth / at / and / worry / dentist / him / told / to / not.<div class="answer"><b>Đáp án:</b> The dentist told him not to worry and looked at his teeth. <span class="tagline">(Câu này trùng với câu 4 trong ảnh.)</span></div></li>
+<li>Thao / didn't / morning / go / of / school / her / this / because / sickness / to.<div class="answer"><b>Đáp án:</b> Thao didn't go to school this morning because of her sickness. <span class="tagline">(Câu này trùng với câu 5 trong ảnh.)</span></div></li>
+</ol></div></details>
+
+<details class="group">
+<summary>VII. Tìm và sửa lỗi sai (15 câu)</summary><div class="inside"><ol>
+<li>They likes playing football on Sundays.<div class="answer"><b>Sửa:</b> They <b>like</b> playing football on Sundays.</div></li>
+<li>David wants to work for an big company.<div class="answer"><b>Sửa:</b> David wants to work for <b>a</b> big company.</div></li>
+<li>They don't have some brothers or sisters.<div class="answer"><b>Sửa:</b> They don't have <b>any</b> brothers or sisters.</div></li>
+<li>How much sugar does he needs to buy?<div class="answer"><b>Sửa:</b> How much sugar does he <b>need</b> to buy?</div></li>
+<li>Mary is a beautiful girl. I like him a lot.<div class="answer"><b>Sửa:</b> Mary is a beautiful girl. I like <b>her</b> a lot.</div></li>
+<li>Peter work in an office in the city center.<div class="answer"><b>Sửa:</b> Peter <b>works</b> in an office in the city center.</div></li>
+<li>Lan is the more beautiful girl in my class.<div class="answer"><b>Sửa:</b> Lan is the <b>most</b> beautiful girl in my class.</div></li>
+<li>How many languages can she speaks?<div class="answer"><b>Sửa:</b> How many languages can she <b>speak</b>?</div></li>
+<li>At weekends, we often eat out on a restaurant.<div class="answer"><b>Sửa:</b> At weekends, we often eat out <b>in</b> a restaurant.</div></li>
+<li>Last month she leaved Ha Noi for Tokyo.<div class="answer"><b>Sửa:</b> Last month she <b>left</b> Ha Noi for Tokyo.</div></li>
+<li>On summer, we usually go to Dalat for our holiday.<div class="answer"><b>Sửa:</b> <b>In</b> summer, we usually go to Dalat for our holiday.</div></li>
+<li>Last night I buyed a good book.<div class="answer"><b>Sửa:</b> Last night I <b>bought</b> a good book.</div></li>
+<li>We reading newspaper at the moment.<div class="answer"><b>Sửa:</b> We <b>are reading newspapers</b> at the moment.</div></li>
+<li>Look at that man! He is going for fall.<div class="answer"><b>Sửa:</b> Look at that man! He is going <b>to</b> fall.</div></li>
+<li>Did you watched television a lot 3 years ago?<div class="answer"><b>Sửa:</b> Did you <b>watch</b> television a lot 3 years ago?</div></li>
+</ol></div></details>
+
+<details class="group">
+<summary>Đọc hiểu 1: Khu vườn ảo của Quang</summary><div class="inside">
+<p>Quang is watering his garden and can't wait to pick the ripe fruit. He spends most of his spare time looking after the garden. Sounds great, doesn't it? But his garden is a virtual one. In today's world, teenagers rely on technology more than in the past. This can be a problem because using computers too much may have harmful effect on both their minds and bodies. They prefer watching TV and playing computer games to reading books, perhaps because they don't have to think and imagine as much. They don't join clubs or have hobbies and they don't play sports. They sit in front of the computer all the time. They don't get out of the house, even for a walk. They are in a world that doesn't exist.</p>
+<p>While Quang now knows the names of many plants, and his English seems to be improving as he chats with his gaming friends from all over the world, his parents are getting worried. They want him to get out more. They are even thinking of banning him from using the computer.</p>
+<ol>
+<li>Is Quang's garden real?<div class="answer"><b>Answer:</b> No, it isn't. It is a virtual garden.</div></li>
+<li>What is the problem with using technology in your free time?<div class="answer"><b>Answer:</b> Using computers too much may have harmful effects on teenagers' minds and bodies.</div></li>
+<li>What leisure activities do teenagers do these days?<div class="answer"><b>Answer:</b> They often watch TV and play computer games.</div></li>
+<li>What are the benefits of using the computer?<div class="answer"><b>Answer:</b> Quang can learn the names of plants and improve his English by chatting with friends around the world.</div></li>
+</ol></div></details>
+
+<details class="group">
+<summary>Đọc hiểu 2: Yoga – True or False và trắc nghiệm</summary><div class="inside">
+<p>Yoga originates in India and it is good for both your body and mind. Anyone can do yoga – women or men, adults or children. Special children's classes are devised to help them to cope with pressures they feel from their schoolwork. By learning how to co-ordinate breathing and movement, yoga helps them to develop body awareness, self-control, and flexibility. Taking up yoga also helps them to focus and become better with daily routines. Start doing yoga by setting aside a regular time for it. Go slowly, listen to your body and don't push it too far as yoga is not a competitive sport. Study each pose and practise it as you control your body and mind. Prepare well before each session: avoid tight clothing and a full stomach. An ideal time to go yoga is before breakfast.</p>
+<p><b>True / False</b></p><ol>
+<li>If your body says “stop”, you should stop and don't push it.<div class="answer"><b>Đáp án:</b> True.</div></li>
+<li>You don't need to understand well the pose you are practising.<div class="answer"><b>Đáp án:</b> False. Bạn cần nghiên cứu và hiểu từng tư thế.</div></li>
+<li>Yoga is competitive.<div class="answer"><b>Đáp án:</b> False. Yoga không phải môn thể thao cạnh tranh.</div></li>
+<li>The best time for doing yoga is the first thing in the morning.<div class="answer"><b>Đáp án:</b> True. Bài đọc nói thời điểm lý tưởng là trước bữa sáng.</div></li>
+</ol>
+<p><b>Multiple choice</b></p><ol start="5">
+<li>What do you learn when you do yoga?<br>A. Co-ordinate breathing and movement · B. Develop body awareness · C. Self-control and flexibility · D. All are correct<div class="answer"><b>Đáp án:</b> D. All are correct.</div></li>
+<li>What is the meaning of “pressures” in the passage?<br>A. Mental distress · B. Compression · C. Impression · D. Force<div class="answer"><b>Đáp án:</b> A. Mental distress (áp lực/căng thẳng tinh thần).</div></li>
+</ol></div></details>
+
+<details class="group">
+<summary>Trắc nghiệm từ câu 30–40</summary><div class="inside"><ol start="30">
+<li>_____ was Alexander Graham Bell born? He was born in 1847.<br>A. When · B. Where · C. Why · D. Who<div class="answer"><b>Đáp án:</b> A. When.</div></li>
+<li>A: Can I speak to Lan please? This is Hung. B: _____.<br>A. Hello, Lan · B. Hello, Hung · C. How are you? · D. How about tomorrow?<div class="answer"><b>Đáp án:</b> B. Hello, Hung.</div></li>
+<li>Could you do me a favor? _____<br>A. Why? · B. What can I do for you? · C. I'm sorry. I'm really busy. · D. Both B and C are correct.<div class="answer"><b>Đáp án:</b> D. Both B and C are correct.</div></li>
+<li>Hey! Lan. How about _____ to the cinema this afternoon? – OK.<br>A. to go · B. going · C. we go · D. go<div class="answer"><b>Đáp án:</b> B. going.</div></li>
+<li>_____ you need any help? Yes. That's very kind of you.<br>A. Do · B. May · C. Can · D. Could<div class="answer"><b>Đáp án:</b> A. Do.</div></li>
+<li>“Why was Ba late?” – “_____ he got up late.”<br>A. However · B. So · C. Because · D. While<div class="answer"><b>Đáp án:</b> C. Because.</div></li>
+<li>My friends worked _____ this semester.<br>A. hardly · B. hard · C. good · D. bad<div class="answer"><b>Đáp án:</b> B. hard.</div></li>
+<li>His parents are _____ of him.<br>A. good · B. fond · C. like · D. proud<div class="answer"><b>Đáp án:</b> D. proud.</div></li>
+<li>She's from France. French is her _____.<br>A. second language · B. mother tongue · C. native speaker · D. result<div class="answer"><b>Đáp án:</b> B. mother tongue.</div></li>
+<li>Playing football and camping are _____ activities.<br>A. outside · B. outhouse · C. outdoor · D. out<div class="answer"><b>Đáp án:</b> C. outdoor.</div></li>
+<li>You _____ get up early in order to do exercises.<br>A. should · B. ought · C. must · D. shouldn't<div class="answer"><b>Đáp án:</b> A. should.</div></li>
+</ol></div></details>
+
+<details class="group">
+<summary>VIII. Writing – 3 chủ đề luyện viết</summary><div class="inside">
+<div class="writing-topic"><b>Topic 1:</b> Write about your favourite activity in your free time.<br><span class="muted">Gợi ý: hoạt động yêu thích là gì; bạn thường làm khi nào và ở đâu; làm cùng ai; vì sao bạn yêu thích hoạt động đó.</span></div>
+<div class="writing-topic"><b>Topic 2:</b> Describe your favourite person.<br><span class="muted">Gợi ý: người đó là ai; ngoại hình; tính cách; sở thích; người đó giúp đỡ hoặc truyền cảm hứng cho bạn như thế nào.</span></div>
+<div class="writing-topic"><b>Topic 3:</b> Write about your last summer vacation / your special holiday.<br><span class="muted">Gợi ý: bạn đi đâu; đi với ai; thời gian chuyến đi; những hoạt động đã làm; cảm xúc và kỷ niệm đáng nhớ.</span></div>
+</div></details>
+<p class="muted">Lưu ý: Một vài câu trong ảnh bị mờ hoặc có lỗi in/thiếu từ; các chỗ cần đối chiếu đã được ghi chú ngay cạnh đáp án.</p>
+</section>
+
 </main><footer>Trang ôn tập Tiếng Anh · Tối ưu cho điện thoại và máy tính</footer>
 <script>
 const bank=[
